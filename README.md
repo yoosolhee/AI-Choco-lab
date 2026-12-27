@@ -1,2 +1,2 @@
-# AI-Choco-lab
+# choco-lab-ai
 AI 이미지 인식 기반 초코볼 영양 분석 및 개인 맞춤형 섭취 가이드 시스템
